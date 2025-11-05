@@ -39,15 +39,27 @@ export default function Home() {
           MOJARNIK
         </h1>
 
-        <Button
-          asChild
-          className="flex items-center justify-center w-[360px] h-[70px] mb-6 rounded-md
-                     bg-red-600 text-white font-bold text-[20px]
-                     hover:bg-gray-300 hover:text-red-600
-                     max-[1024px]:w-1/2 max-[1024px]:h-[12vw] max-[1024px]:text-[3vw]"
-        >
-          <Link href="/login/system">LOGIN</Link>
-        </Button>
+        <div className="flex flex-col gap-4">
+          <Button
+            asChild
+            className="flex items-center justify-center w-[360px] h-[70px] rounded-md
+                       bg-red-600 text-white text-[20px]
+                       hover:bg-gray-300 hover:text-red-600
+                       max-[1024px]:w-1/2 max-[1024px]:h-[12vw] max-[1024px]:text-[3vw]"
+          >
+            <Link href="/login/system">LOGIN SEBAGAI ADMIN</Link>
+          </Button>
+
+          <Button
+            asChild
+            className="flex items-center justify-center w-[360px] h-[70px] rounded-md
+                       bg-red-600 text-white text-[20px]
+                       hover:bg-gray-300 hover:text-red-600
+                       max-[1024px]:w-1/2 max-[1024px]:h-[12vw] max-[1024px]:text-[3vw]"
+          >
+            <Link href="/login/dosen">LOGIN SEBAGAI DOSEN</Link>
+          </Button>
+        </div>
       </section>
     </main>
   )

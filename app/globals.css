@@ -44,7 +44,7 @@
 }
 
 body {
-  font-family: 'Open Sans', sans-serif;
+  font-family: 'montserrat';
 }
 
 :root {
@@ -124,3 +124,4 @@ body {
     @apply bg-background text-foreground;
   }
 }
+
